@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Leonel Omar Sánchez Díaz — CV | cv.losd.com.ar</title>
+  <meta name="description" content="CV profesional de Leonel Omar Sánchez Díaz: Sistemas, Redes, Telecomunicaciones, Servidores, Seguridad Electrónica y Energías Renovables." />
+  <style>
+    :root {
+      --bg: #f4f6f9;
+      --surface: #ffffff;
+      --surface-alt: #f8fafc;
+      --text: #0f172a;
+      --muted: #475569;
+      --line: #e2e8f0;
+      --accent: #0f4c81;
+      --accent-soft: #e6f0f8;
+      --badge-adv: #065f46;
+      --badge-adv-bg: #d1fae5;
+      --badge-int: #1e40af;
+      --badge-int-bg: #dbeafe;
+      --badge-bas: #475569;
+      --badge-bas-bg: #f1f5f9;
+      --radius: 14px;
+      --shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+      padding: 28px 16px 56px;
+    }
+
+    .container {
+      max-width: 980px;
+      margin: 0 auto;
+    }
+
+    /* Header / Hero */
+    .hero {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 28px;
+      display: flex;
+      gap: 24px;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      margin-bottom: 20px;
+    }
+
+    .hero-left {
+      display: flex;
+      gap: 22px;
+      align-items: center;
+      flex: 1 1 520px;
+      flex-wrap: wrap;
+    }
+
+    .avatar-wrap {
+      width: 112px;
+      height: 112px;
+      border-radius: 50%;
+      overflow: hidden;
+      border: 3px solid var(--accent-soft);
+      box-shadow: 0 4px 12px rgba(15, 76, 129, 0.14);
+      flex-shrink: 0;
+      background: var(--surface-alt);
+    }
+
+    .avatar-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 20%;
+      display: block;
+    }
+
+    .hero-info h1 {
+      font-size: 1.75rem;
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+      color: var(--text);
+    }
+
+    .hero-role {
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--accent);
+      margin-top: 4px;
+    }
+
+    .meta-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 12px;
+    }
+
+    .pill {
+      font-size: 0.85rem;
+      color: var(--muted);
+      background: var(--surface-alt);
+      border: 1px solid var(--line);
+      padding: 4px 10px;
+      border-radius: 999px;
+      text-decoration: none;
+    }
+
+    .pill strong {
+      color: var(--text);
+      font-weight: 600;
+    }
+
+    .hero-actions {
+      display: flex;
+      gap: 10px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 16px;
+      border-radius: 10px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: all 0.15s ease;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #ffffff;
+    }
+
+    .btn-primary:hover {
+      background: #0b3961;
+    }
+
+    .btn-secondary {
+      background: var(--surface);
+      color: var(--text);
+      border-color: var(--line);
+    }
+
+    .btn-secondary:hover {
+      background: var(--surface-alt);
+    }
+
+    /* Sections */
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 24px 28px;
+      margin-bottom: 20px;
+    }
+
+    .section-title {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 14px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--line);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .section-subtitle {
+      font-size: 0.82rem;
+      font-weight: 500;
+      color: var(--muted);
+    }
+
+    p {
+      color: var(--text);
+      font-size: 0.96rem;
+    }
+
+    .muted {
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    /* Grid for IT Skills */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 14px;
+    }
+
+    .skill-item {
+      background: var(--surface-alt);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 14px 16px;
+    }
+
+    .skill-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 6px;
+    }
+
+    .skill-name {
+      font-weight: 700;
+      font-size: 0.98rem;
+      color: var(--text);
+    }
+
+    .badge {
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 2px 9px;
+      border-radius: 999px;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      white-space: nowrap;
+    }
+
+    .badge-adv {
+      color: var(--badge-adv);
+      background: var(--badge-adv-bg);
+    }
+
+    .badge-int {
+      color: var(--badge-int);
+      background: var(--badge-int-bg);
+    }
+
+    .badge-bas {
+      color: var(--badge-bas);
+      background: var(--badge-bas-bg);
+    }
+
+    .skill-desc {
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    /* Tags for Other Knowledge */
+    .tags-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 12px;
+    }
+
+    .tag-box {
+      border: 1px solid var(--line);
+      background: var(--surface-alt);
+      border-radius: 10px;
+      padding: 12px 14px;
+    }
+
+    .tag-box strong {
+      display: block;
+      font-size: 0.93rem;
+      color: var(--accent);
+      margin-bottom: 3px;
+    }
+
+    .tag-box span {
+      font-size: 0.86rem;
+      color: var(--muted);
+    }
+
+    /* Timeline for Experience */
+    .timeline {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .role-card {
+      border-left: 3px solid var(--accent);
+      padding-left: 16px;
+    }
+
+    .role-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 6px;
+      margin-bottom: 6px;
+    }
+
+    .role-title {
+      font-weight: 700;
+      font-size: 1rem;
+      color: var(--text);
+    }
+
+    .role-period {
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 2px 10px;
+      border-radius: 999px;
+    }
+
+    .role-card ul {
+      padding-left: 18px;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    .role-card li {
+      margin-bottom: 3px;
+    }
+
+    /* Education & Extra */
+    .two-col {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 18px;
+    }
+
+    .edu-item {
+      background: var(--surface-alt);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 14px 16px;
+      margin-bottom: 10px;
+    }
+
+    .edu-item strong {
+      display: block;
+      font-size: 0.94rem;
+      color: var(--text);
+    }
+
+    .edu-item span {
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    .footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.84rem;
+      margin-top: 24px;
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+        padding: 0;
+      }
+      .hero-actions {
+        display: none;
+      }
+      .card, .hero {
+        box-shadow: none;
+        border: 1px solid #cbd5e1;
+        break-inside: avoid;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .hero, .card {
+        padding: 20px;
+      }
+      .hero-info h1 {
+        font-size: 1.45rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- Encabezado principal -->
+    <header class="hero">
+      <div class="hero-left">
+        <div class="avatar-wrap">
+          <img src="foto-perfil.jpg" alt="Foto de perfil de Leonel Omar Sánchez Díaz" />
+        </div>
+        <div class="hero-info">
+          <h1>Leonel Omar Sánchez Díaz</h1>
+          <div class="hero-role">Sistemas, Redes, Telecomunicaciones, Servidores y Soporte Técnico</div>
+          <div class="meta-pills">
+            <span class="pill"><strong>Ubicación:</strong> San Miguel (AMBA), Buenos Aires</span>
+            <a class="pill" href="tel:+5491161101111"><strong>Tel:</strong> (+54 9) 11 6110-1111</a>
+            <span class="pill"><strong>Disponibilidad:</strong> Full-Time · Reubicación: Sí</span>
+            <span class="pill"><strong>Idiomas:</strong> Español · Inglés (Básico)</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="https://wa.me/5491161101111" target="_blank" rel="noopener noreferrer">Contactar por WhatsApp</a>
+        <button class="btn btn-secondary" type="button" onclick="window.print()">Imprimir / PDF</button>
+      </div>
+    </header>
+
+    <!-- Perfil profesional y expectativas -->
+    <section class="card">
+      <h2 class="section-title">Perfil Profesional y Expectativas <span class="section-subtitle">Actualizado 2026</span></h2>
+      <p style="margin-bottom: 10px;">
+        Profesional en sistemas y telecomunicaciones con sólida experiencia en soporte técnico B2B y B2C, redes estructuradas e inalámbricas, fibra óptica, administración de servidores, seguridad electrónica y energías renovables. Orientado a la resolución ágil de problemas, el trabajo en equipo, el liderazgo de tareas y la capacitación técnica.
+      </p>
+      <p class="muted">
+        Busco desarrollarme en un rol estable en sistemas, soporte técnico, redes o telecomunicaciones con disponibilidad full-time y apertura a reubicación. Proyección de formación en Administración de Empresas para 2027.
+      </p>
+    </section>
+
+    <!-- Informática / Software -->
+    <section class="card">
+      <h2 class="section-title">Áreas de Informática y Software <span class="section-subtitle">7 categorías</span></h2>
+      <div class="skills-grid">
+        <div class="skill-item">
+          <div class="skill-header">
+            <span class="skill-name">Redes</span>
+            <span class="badge badge-adv">Avanzado</span>
+          </div>
+          <p class="skill-desc">Cableado estructurado, Access Points, routers y firewalls, enlaces inalámbricos, WISP/ISP (AP, CPE, FTTH/GPON) y soporte en nodos y torres (PTP, Multi-punto, Huawei, UBNT y MikroTik).</p>
+        </div>
+
+        <div class="skill-item">
+          <div class="skill-header">
+            <span class="skill-name">Sistemas Operativos</span>
+            <span class="badge badge-adv">Avanzado</span>
+          </div>
+          <p class="skill-desc">Windows Client (XP, 7, 10, 11), Windows Server (2012–2022, 2025) y Linux (Ubuntu, Alma Linux, OBS), junto con virtualización y servicios de servidor (VMware, Proxmox, Active Directory, Exchange).</p>
+        </div>
+
+        <div class="skill-item">
+          <div class="skill-header">
+            <span class="skill-name">Base de Datos</span>
+            <span class="badge badge-int">Intermedio</span>
+          </div>
+          <p class="skill-desc">Conocimientos aplicados en entornos de servidores, soporte de sistemas y desarrollo web en proyectos técnicos y freelance.</p>
+        </div>
+
+        <div class="skill-item">
+          <div class="skill-header">
+            <span class="skill-name">Programación</span>
+            <span class="badge badge-int">Intermedio</span>
+          </div>
+          <p class="skill-desc">Programación web con HTML, PHP y Java (nivel intermedio), complementada con armado de servidores para programadores como freelance.</p>
+        </div>
+
+        <div class="skill-item">
+          <div class="skill-header">
+            <span class="skill-name">Herramientas Office</span>
+            <span class="badge badge-int">Intermedio</span>
+          </div>
+          <p class="skill-desc">Microsoft Office y Google Workspace aplicados a gestión administrativa, control de stock, documentación, seguimiento de proyectos y atención B2B/B2C.</p>
+        </div>
+
+        <div class="skill-item">
+          <div class="skill-header">
+            <span class="skill-name">Herramientas Gráficas</span>
+            <span class="badge badge-int">Intermedio</span>
+          </div>
+          <p class="skill-desc">Manejo de Canva para diseño gráfico y apoyo visual, liderando proyectos de diseño y coordinación para pymes y emprendimientos.</p>
+        </div>
+
+        <div class="skill-item">
+          <div class="skill-header">
+            <span class="skill-name">Software de Gestión</span>
+            <span class="badge badge-bas">Básico</span>
+          </div>
+          <p class="skill-desc">Gestión operativa, control de stock y etiquetado, seguimiento de proyectos, soporte a control de accesos e implementación de proyectos con ERP/CRM/stock para ISP y datacenter/clientes.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Otros conocimientos -->
+    <section class="card">
+      <h2 class="section-title">Otros Conocimientos</h2>
+      <div class="tags-list">
+        <div class="tag-box">
+          <strong>Energías Renovables</strong>
+          <span>Cursos en AUSA y MSM sobre paneles solares y sistemas termo solares.</span>
+        </div>
+        <div class="tag-box">
+          <strong>Seguridad Electrónica y Control de Accesos</strong>
+          <span>Instalación y mantenimiento de cámaras profesionales, alarmas y control de accesos.</span>
+        </div>
+        <div class="tag-box">
+          <strong>Telecomunicaciones y Fibra Óptica</strong>
+          <span>Enlaces inalámbricos, entornos WISP/ISP, FTTH/GPON y soporte en nodos y torres.</span>
+        </div>
+        <div class="tag-box">
+          <strong>Diagnóstico y Mantenimiento de Hardware</strong>
+          <span>Reparación y mantenimiento de PCs, impresoras y equipos educativos (ARSAT, TDA, Conectar Igualdad).</span>
+        </div>
+        <div class="tag-box">
+          <strong>Domótica y Tecnología Aplicada</strong>
+          <span>Domótica, drones y armado de servidores a medida para entornos de desarrollo.</span>
+        </div>
+        <div class="tag-box">
+          <strong>Conducción y Movilidad</strong>
+          <span>Licencias de conducir Tipo B1 y B2 vigentes desde 2010.</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experiencia laboral -->
+    <section class="card">
+      <h2 class="section-title">Experiencia Laboral</h2>
+      <div class="timeline">
+        <article class="role-card">
+          <div class="role-top">
+            <div class="role-title">Freelancer — Técnico en Informática y Redes (Dueño)</div>
+            <span class="role-period">Marzo 2016 – Julio 2023</span>
+          </div>
+          <ul>
+            <li>Mantenimiento de sistemas, servidores y redes estructuradas.</li>
+            <li>Instalación de sistemas de seguridad (cámaras profesionales y alarmas).</li>
+            <li>Soporte técnico en domicilios y empresas (B2B y B2C), asesoramiento y asistencia remota.</li>
+          </ul>
+        </article>
+
+        <article class="role-card">
+          <div class="role-top">
+            <div class="role-title">Soporte Técnico — Linke.ar / Infovip SRL</div>
+            <span class="role-period">Diciembre 2013 – Febrero 2016</span>
+          </div>
+          <ul>
+            <li>Mantenimiento de cableado estructurado y servidores virtualizados (Windows / Linux).</li>
+            <li>Soporte en nodos y torres de comunicación (PTP, Multi-punto, UBNT y MikroTik).</li>
+            <li>Instalación de enlaces inalámbricos y WISP/ISP (AP, CPE, FTTH).</li>
+          </ul>
+        </article>
+
+        <article class="role-card">
+          <div class="role-top">
+            <div class="role-title">Operario / Administrativo — Correo Argentino</div>
+            <span class="role-period">Marzo 2013 – Noviembre 2013</span>
+          </div>
+          <ul>
+            <li>Recepción y control de equipos informáticos (ARSAT, TDA, netbooks).</li>
+            <li>Soporte técnico en servidores y netbooks educativas (proyecto Conectar Igualdad).</li>
+            <li>Gestión de stock y etiquetado de productos.</li>
+          </ul>
+        </article>
+
+        <article class="role-card">
+          <div class="role-top">
+            <div class="role-title">Auxiliar en Sistemas — CROMOSOL S.A.C.I.F.E.I</div>
+            <span class="role-period">Febrero 2012 – Noviembre 2012</span>
+          </div>
+          <ul>
+            <li>Mantenimiento y diagnóstico de computadoras e impresoras.</li>
+            <li>Relevamiento y organización de cableado estructurado y soporte en control de accesos.</li>
+            <li>Renuncia voluntaria para priorizar estudios universitarios/terciarios.</li>
+          </ul>
+        </article>
+
+        <article class="role-card">
+          <div class="role-top">
+            <div class="role-title">Técnico en Informática — FOX Informática</div>
+            <span class="role-period">Diciembre 2010 – Marzo 2011</span>
+          </div>
+          <ul>
+            <li>Reparación y mantenimiento de computadoras.</li>
+            <li>Atención al cliente en local y oficina técnica.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- Educación -->
+    <section class="card">
+      <h2 class="section-title">Formación Académica</h2>
+      <div class="two-col">
+        <div>
+          <div class="edu-item">
+            <strong>Técnico Superior en Análisis de Sistemas / Instalación y Mantenimiento de Sistemas Informáticos</strong>
+            <span>ISFT 182 (2009 – 2019 · restan 2 materias para finalizar, con certificado con sello)</span>
+          </div>
+          <div class="edu-item">
+            <strong>Analista de Sistemas</strong>
+            <span>UNSAM (2007 – 2009 · 2 años cursados)</span>
+          </div>
+        </div>
+        <div>
+          <div class="edu-item">
+            <strong>Bachiller en Economía y Gestión de las Organizaciones</strong>
+            <span>Nivel Secundario Completo (2006)</span>
+          </div>
+          <div class="edu-item">
+            <strong>Capacitación Continua</strong>
+            <span>Energías renovables (AUSA y MSM) · Proyección 2027 en Administración de Empresas</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      Leonel Omar Sánchez Díaz · cv.losd.com.ar · Teléfono: (+54 9) 11 6110-1111 · Referencias disponibles a solicitud
+    </footer>
+  </div>
+</body>
+</html>
